@@ -1,0 +1,194 @@
+:root {
+    --pubg-gold: #f39c12;
+    --pubg-dark: #121212;
+    --pubg-grey: #242424;
+    --danger: #e74c3c;
+}
+
+body {
+    background-color: var(--pubg-dark);
+    color: white;
+    margin: 0;
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+}
+
+header {
+    background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('pubg-bg.jpg');
+    background-size: cover;
+    text-align: center;
+    padding: 60px 0;
+    border-bottom: 3px solid var(--pubg-gold);
+}
+
+nav a {
+    color: var(--pubg-gold);
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.section {
+    padding: 50px 10%;
+    text-align: center;
+}
+
+.title {
+    color: var(--pubg-gold);
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.weapon-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: var(--pubg-grey);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.weapon-table th, .weapon-table td {
+    padding: 15px;
+    border: 1px solid #333;
+}
+
+.weapon-table th {
+    background-color: var(--pubg-gold);
+    color: black;
+}
+
+.mini-btn, .buy-btn, .plat-btn {
+    display: inline-block;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.mini-btn { background: #555; color: white; font-size: 12px; }
+.buy-btn { background: var(--pubg-gold); color: black; margin-top: 15px; font-size: 18px; }
+.plat-btn { background: var(--danger); color: white; margin: 10px; min-width: 120px; }
+
+.buy-btn:hover, .plat-btn:hover {
+    filter: brightness(1.2);
+    transform: translateY(-3px);
+}
+
+.shop-card {
+    background: var(--pubg-grey);
+    padding: 30px;
+    border: 2px dashed var(--pubg-gold);
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+footer {
+    background: #000;
+    padding: 20px;
+    font-size: 14px;
+}
+.packs-section {
+    padding: 60px 20px;
+    background-color: #121212;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 32px;
+    color: #f39c12; 
+    margin-bottom: 40px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 2px 2px 10px rgba(243, 156, 18, 0.3);
+}
+.packs-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+}
+
+.pack-card {
+    background: linear-gradient(145deg, #1e1e1e, #252525);
+    border: 1px solid #333;
+    border-radius: 15px;
+    width: 260px;
+    padding: 30px 20px;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+}
+
+.pack-card:hover {
+    transform: translateY(-10px);
+    border-color: #f39c12;
+    box-shadow: 0 15px 30px rgba(243, 156, 18, 0.2);
+}
+
+.pack-icon {
+    font-size: 50px;
+    margin-bottom: 15px;
+    filter: drop-shadow(0 0 10px #f39c12);
+}
+
+.pack-name {
+    font-size: 20px;
+    color: #fff;
+    margin: 10px 0;
+}
+
+.pack-desc {
+    font-size: 14px;
+    color: #aaa;
+    margin-bottom: 20px;
+}
+
+.pack-price {
+    font-size: 22px;
+    font-weight: bold;
+    color: #e6995d; /* Yashil rang narx uchun */
+    margin-bottom: 20px;
+}
+
+.buy-btn {
+    background-color: #f39c12;
+    color: #000;
+    border: none;
+    padding: 12px 25px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+    transition: background 0.3s ease;
+    text-transform: uppercase;
+    width: 450px;
+}
+
+.buy-btn:hover {
+    background-color: #e67e22;
+    box-shadow: 0 0 15px rgba(230, 126, 34, 0.5);
+}
+
+    @media (max-width: 600px) {
+        .pack-card {
+            width: 100%;
+        }
+    }
+.buy-btt{
+    
+    background-color: #f39c12;
+    color: #000;
+    border: none;
+    padding: 12px 25px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 100%;
+    transition: background 0.3s ease;
+    text-transform: uppercase;
+}

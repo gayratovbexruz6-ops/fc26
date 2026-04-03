@@ -1,0 +1,95 @@
+.rating-container {
+    padding: 80px 10%;
+    background: #0d0d10;
+}
+
+.rating-table-wrapper {
+    background: rgba(255, 255, 255, 0.02);
+    border-radius: 20px;
+    padding: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    overflow-x: auto; /* Mobil qurilmalar uchun */
+}
+
+.rating-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+    color: #eee;
+}
+
+.rating-table thead th {
+    padding: 20px;
+    border-bottom: 2px solid #00ff87;
+    color: #00ff87;
+    text-transform: uppercase;
+    font-size: 14px;
+    letter-spacing: 1px;
+}
+
+.rating-table tbody tr {
+    transition: 0.3s;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.rating-table tbody tr:hover {
+    background: rgba(0, 255, 135, 0.05);
+    transform: scale(1.01);
+}
+
+.rating-table td {
+    padding: 20px;
+    vertical-align: middle;
+}
+
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.user-info img {
+    width: 40px;
+    height: 40px;
+    background: #333;
+    border-radius: 50%;
+    border: 2px solid #00ff87;
+}
+
+.rank-num {
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    line-height: 30px;
+    text-align: center;
+    border-radius: 50%;
+    font-weight: bold;
+    color: #000;
+}
+
+.gold-row .rank-num {
+    background: #ffd700;
+    box-shadow: 0 0 10px rgba(255, 215, 0, 0.5);
+}
+
+.silver-row .rank-num {
+    background: #c0c0c0;
+    box-shadow: 0 0 10px rgba(192, 192, 192, 0.5);
+}
+
+.score {
+    font-weight: bold;
+    color: #00ff87;
+    font-family: 'Courier New', Courier, monospace;
+    font-size: 18px;
+}
+
+.rating-table td i {
+    margin-right: 8px;
+    color: #777;
+}
+
+.section-title{
+        color: #00ff87;
+
+}

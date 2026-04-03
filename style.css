@@ -1,0 +1,362 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;700;900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background-color: #0b0b0d;
+    color: #fff;
+    scroll-behavior: smooth;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 10%;
+    background: rgba(0, 0, 0, 0.8);
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+.logo span {
+    color: #00ff87;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    margin-left: 30px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #00ff87;
+}
+
+.btn-join {
+    background: #00ff87;
+    color: #000 !important;
+    padding: 8px 20px;
+    border-radius: 5px;
+}
+
+.hero {
+    height: 80vh;
+    background: linear-gradient(rgba(0, 0, 0, 0.6), rgba(0, 0, 0, 0.6)),
+        url('https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=1500&q=80');
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+
+.hero-content h1 {
+    font-size: 60px;
+    font-weight: 900;
+}
+
+.hero-content h1 span {
+    display: block;
+    color: #00ff87;
+    text-shadow: 0 0 20px rgba(0, 255, 135, 0.5);
+}
+
+.btn-main {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 15px 40px;
+    background: #fff;
+    color: #000;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 50px;
+    transition: 0.3s;
+}
+
+.btn-main:hover {
+    transform: scale(1.1);
+    background: #00ff87;
+}
+
+.packs-container {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.section-title {
+    font-size: 36px;
+    margin-bottom: 40px;
+    letter-spacing: 2px;
+}
+
+.packs-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.pack-card {
+    background: #1a1a1e;
+    padding: 40px 20px;
+    border-radius: 20px;
+    border: 1px solid #333;
+    transition: 0.4s;
+    position: relative;
+    overflow: hidden;
+}
+
+.pack-card:hover {
+    transform: translateY(-10px);
+    border-color: #00ff87;
+    box-shadow: 0 10px 30px rgba(0, 255, 135, 0.2);
+}
+
+.pack-img i {
+    font-size: 60px;
+    margin-bottom: 20px;
+    color: #00ff87;
+}
+
+.price {
+    display: block;
+    font-size: 24px;
+    font-weight: bold;
+    margin: 20px 0;
+    color: #ffd700;
+}
+
+.btn-buy {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    background: #333;
+    color: #fff;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.pack-card:hover .btn-buy {
+    background: #00ff87;
+    color: #000;
+}
+
+footer {
+    padding: 40px;
+    text-align: center;
+    background: #050505;
+    border-top: 1px solid #222;
+    font-size: 14px;
+    color: #666;
+}
+
+
+.player-card-section {
+    padding: 80px 10%;
+    text-align: center;
+}
+
+.card-container {
+    display: flex;
+    justify-content: center;
+    perspective: 1000px;
+}
+
+.fc26-card {
+    width: 320px;
+    height: 480px;
+    background: #000;
+    border-radius: 20px;
+    position: relative;
+    overflow: hidden;
+    color: #fff;
+    cursor: pointer;
+    transition: transform 0.6s, box-shadow 0.6s;
+    transform-style: preserve-3d;
+    border: 2px solid #333;
+}
+
+.fc26-card:hover {
+    transform: translateY(-20px) rotateY(10deg) rotateX(10deg);
+    box-shadow: 0 0 50px rgba(0, 255, 135, 0.4);
+    border-color: #00ff87;
+}
+
+.card-background {
+    position: absolute;
+    top: -50%;
+    left: -50%;
+    width: 200%;
+    height: 200%;
+    background: radial-gradient(circle, rgba(0, 255, 135, 0.1) 0%, rgba(0, 0, 0, 0) 70%);
+    z-index: 1;
+    animation: rotate 10s linear infinite;
+}
+
+.player-info {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    z-index: 3;
+}
+
+.rating-rank {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-weight: 900;
+}
+
+.rating {
+    font-size: 50px;
+    color: #00ff87;
+    text-shadow: 0 0 10px rgba(0, 255, 135, 0.5);
+}
+
+.rank {
+    font-size: 18px;
+    color: #777;
+    text-transform: uppercase;
+}
+
+.player-logo {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.team-logo {
+    width: 35px;
+    height: auto;
+}
+
+.flag {
+    width: 30px;
+    height: auto;
+    border-radius: 4px;
+}
+
+.player-image {
+    width: 130%;
+    height: auto;
+    position: absolute;
+    bottom: 50px;
+    left: -15%;
+    z-index: 2;
+    transition: transform 0.6s;
+}
+
+.fc26-card:hover .player-image {
+    transform: scale(1.05) translateY(-10px);
+}
+
+.card-footer {
+    position: absolute;
+    bottom: 20px;
+    left: 0;
+    width: 100%;
+    padding: 0 20px;
+    z-index: 3;
+    text-align: center;
+}
+
+.player-name {
+    font-size: 32px;
+    font-weight: 900;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    color: #00ff87;
+    text-shadow: 0 0 15px rgba(0, 255, 135, 0.4);
+}
+
+.stats {
+    display: flex;
+    justify-content: space-around;
+    gap: 15px;
+    font-size: 14px;
+    color: #aaa;
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 10px;
+}
+
+.stat-col {
+    display: flex;
+    flex-direction: column;
+    gap: 3px;
+    text-align: left;
+}
+
+.stat-col span {
+    font-weight: bold;
+}
+
+.card-border {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 2px solid transparent;
+    border-radius: 20px;
+    z-index: 4;
+}
+
+.fc26-card:hover .card-border {
+    animation: borderGlow 1.5s infinite alternate;
+}
+
+@keyframes rotate {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+}
+
+@keyframes borderGlow {
+    0% {
+        border-color: rgba(0, 255, 135, 0.2);
+        box-shadow: 0 0 10px rgba(0, 255, 135, 0.2);
+    }
+
+    100% {
+        border-color: rgba(0, 255, 135, 1);
+        box-shadow: 0 0 30px rgba(0, 255, 135, 0.5);
+    }
+}
+
+.bot-tob-pob{
+    width: 50px;
+    height: 40px;
+}
